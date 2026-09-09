@@ -181,6 +181,7 @@ This category collects papers that propose graph-based methods, without combinin
 | FreshDiskANN: A Fast and Accurate Graph-Based ANN Index for Streaming Similarity Search | 2021                  | Singh et al.                      | [link](https://dcreager.net/pdf/Singh2021.pdf)                                                            |
 | SPANN: Highly-efﬁcient Billion-scale Approximate Nearest Neighbor Search | NeurIPS2021           | Chen et al.                       | [link](https://proceedings.neurips.cc/paper_files/paper/2021/file/299dc35e747eb77177d9cea10a802da2-Paper.pdf) |
 | I/O Optimizations for Graph-Based Disk-Resident Approximate Nearest Neighbor Search: A Design Space Exploration | VLDB2026 | Li et al. | [link](https://dl.acm.org/doi/10.14778/3801059.3801064) |
+| LSM-VEC: A Large-Scale Disk-Based System for Dynamic Vector Search | 2025 | Zhong et al. | [link](https://arxiv.org/pdf/2505.17152) |
 
 
 ### 8. Survey and benchmark
@@ -240,6 +241,8 @@ This category collects papers that propose graph-based methods, without combinin
 
 | Title   | Venue   | Authors   | Link   |
 |-------|--------|----------|-----------|
+| ByteX: A Unified AI Search Engine at ByteDance | 2026 | Tian et al. | [link](https://arxiv.org/pdf/2608.30607v1) |
+| TEngineDB-V: An OLAP-Native Vector Search System for Large-k Workloads at Tencent | VLDB2026 | Wu et al. | [link](https://arxiv.org/pdf/2608.00650v1) |
 | HARMONY: A Scalable Distributed Vector Database for High-Throughput Approximate Nearest Neighbor Search | SIGMOD2026 | Xu et al. | [link](https://dl.acm.org/doi/10.1145/3749167) |
 |OdinANN: Direct Insert for Consistently Stable Performance in Billion-Scale Graph-Based Vector Search | FAST2026| Guo et.al| [link](https://www.usenix.org/system/files/conf%C3%A9rence/fast26/fast26spring-prepub_guo.pdf) |
 | VStream: A Distributed Streaming Vector Search System | VLDB2025 | Gong et al. | [link](https://www.vldb.org/pvldb/vol18/p1593-gao.pdf) |
