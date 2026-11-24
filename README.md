@@ -9,7 +9,7 @@ Let's dive into ANN search and vector database!
 ## Introduction of ANN search
 In general, there are many great articles in the website of [Pinecone](https://www.pinecone.io/learn/) and [Zilliz](https://zilliz.com/learn), including core components, deep dives, user cases and ML foundations in the field of vector databases.
 
-Recently, the 1st Workshop on Vector Databases is held along with ICML2025. Please refer to [VecDB](https://vecdb-ws.github.io/icml2025/) for detailed technical report.
+The 1st Workshop on Vector Databases is held along with ICML2025. Please refer to [VecDB](https://vecdb-ws.github.io/icml2025/) for detailed technical report.
 
 If you are a Chinese developer and want to learn about the getting-started concepts and techniques in ANN search with vector datasets, here is a [blog](https://zhuanlan.zhihu.com/p/686251186) that contains most of the concepts for a beginner.
 
@@ -34,37 +34,13 @@ In this section, we provide papers refined with categories. We also provide comm
 
 
 ### 0. Upcoming papers
-We are excited to track the latest papers in vector search from major 2026 conferences cycle.
-Our collection is presently being updated, and we look forward to sharing the full categorized list shortly.
-
+We are excited to track the latest papers in vector search from major 2027 conference cycles.
 
 | Title   | Venue   | Authors   | Link   |
 |---------|---------|-----------|--------|
-|OdinANN: Direct Insert for Consistently Stable Performance in Billion-Scale Graph-Based Vector Search | FAST2026| Guo et.al| [link](https://www.usenix.org/system/files/conf%C3%A9rence/fast26/fast26spring-prepub_guo.pdf) |
-| Scalable Graph Indexing using GPUs for Approximate Nearest Neighbor Search | SIGMOD2026 | Li et al. | [link](https://arxiv.org/abs/2508.08744) |
-| AlayaLaser: Efficient Index Layout and Search Strategy for Large-scale High-dimensional Vector Similarity Search | SIGMOD2026 | Chen et al. | [link](https://arxiv.org/pdf/2602.23342) |
-| Enhancing Graph-based Approximate Maximum Inner Product Search via Norm-Adaptive Partitioning | SIGMOD2026 | Zhao et al. | [link](https://dl.acm.org/doi/10.1145/3802051) |
-| FGIM: a Fast Graph-based Indexes Merging Framework for Approximate Nearest Neighbor Search | SIGMOD2026 | Wu et al. | [link](https://dl.acm.org/doi/10.1145/3786651) |
-| HARMONY: A Scalable Distributed Vector Database for High-Throughput Approximate Nearest Neighbor Search | SIGMOD2026 | Xu et al. | [link](https://dl.acm.org/doi/10.1145/3749167) |
-| TRIM: Accelerating High-Dimensional Vector Similarity Search with Enhanced Triangle-Inequality-Based Pruning | SIGMOD2026 | Song et al. | [link](https://dl.acm.org/doi/10.1145/3769838) |
-| Accelerating High-Dimensional ANN Search via Skipping Redundant Distance Computations | SIGMOD2026 | Song et al. | [link](https://dl.acm.org/doi/10.1145/3769753) |
-| DARTH: Declarative Recall Through Early Termination for Approximate Nearest Neighbor Search | SIGMOD2026 | Chatzakis et al. | [link](https://dl.acm.org/doi/10.1145/3749160) |
-| TaCo: Data-adaptive and Query-aware Subspace Collision for High-dimensional Approximate Nearest Neighbor Search | SIGMOD2026 | Wei et al. | [link](https://dl.acm.org/doi/10.1145/3802118) |
-| Through the Lens of Hubness: A Revisit on Graph-Based Approximate Nearest Neighbor Search: [Experiments & Analysis] | SIGMOD2026 | Xu et al. | [link](https://dl.acm.org/doi/10.1145/3802120) |
-| ConANN: Conformal Approximate Nearest Neighbor Search | VLDB2026 | Horchidan et al. | [link](https://dl.acm.org/doi/10.14778/3772181.3772184) |
-| JHQ: Johnson-Lindenstrauss Enhanced Hierarchical Quantization for High-Dimensional Approximate Nearest Neighbor Search | VLDB2026 | Han et al. | [link](https://www.vldb.org/pvldb/vol19/p1530-han.pdf) |
-| I/O Optimizations for Graph-Based Disk-Resident Approximate Nearest Neighbor Search: A Design Space Exploration | VLDB2026 | Li et al. | [link](https://dl.acm.org/doi/10.14778/3801059.3801064) |
-| Quantization Meets Projection: A Happy Marriage for Approximate k-Nearest Neighbor Search | VLDB2026 | Yang et al. | [link](https://dl.acm.org/doi/10.14778/3797919.3797931) |
-| Distance Comparison Operations Are Not Silver Bullets in Vector Similarity Search: A Benchmark Study on Their Merits and Limits [Experiment, Analysis, and Benchmark] | ICDE2026 | Zheng et al. | [link](https://arxiv.org/pdf/2604.02801) |
-| SINDI: An Efficient Index for Sparse Vector Approximate Maximum Inner Product Search | ICDE2026 | Li et al. | [link](https://arxiv.org/pdf/2509.08395) |
-| Approximate Diverse k-nearest Neighbor Search in Vector Database | ICDE2026 | Zhao et al. | [link](https://arxiv.org/pdf/2510.27243) |
-| GLIDE: GPU-Accelerated ANN Graph Index Construction via Data Locality | ICDE2026 | Ruan et al. | [link](https://icde2026.github.io/accepted-papers.html) |
-| Trading Vector Data in Vector Databases | ICDE2026 | Cheng et al. | [link](https://arxiv.org/pdf/2511.07139) |
-| Text2VectorSQL: Towards a Unified Interface for Vector Search and SQL Queries | ICDE2026 | Wang et al. | [link](https://arxiv.org/pdf/2506.23071) |
-| MINT: Multi-Vector Search Index Tuning | ICDE2026 | Zhu et al. | [link](https://arxiv.org/pdf/2504.20018) |
-| SQLVec: SQL-Based Vector Similarity Search | ICDE2026 | Zhang et al. | [link](https://icde2026.github.io/accepted-papers.html) |
-| Generalized Range Filtering Approximate Nearest Neighbor Search: Containment and Overlap | KDD2026 | Liu et al. | [link](https://dl.acm.org/doi/10.1145/3770855.3817986) |
-| Hitcher: Efficient GPU-based Vector Search via Cluster-Centric Kernel and Hitch-Ride Ordering | KDD2026 | Zhou et al. | [link](https://dl.acm.org/doi/10.1145/3770854.3780212) |
+| MERIT: Efficient In-Place Deletion for Dynamic Graph-Based Approximate Nearest Neighbor Indexes | VLDB2027 | Wu et al. | [link](https://arxiv.org/abs/2607.29173) |
+| Efficient Approximate Nearest Neighbor Search under Multi-Attribute Range Filter (KHI) | ICDE2027 | Yu et al. | [link](https://arxiv.org/abs/2602.15488) |
+| D-LIRA: Budgeted Maintenance for Learned Partition Pruning in Dynamic ANN Search | ICDE2027 | Zeng et al. |  |
 
 
 
@@ -100,6 +76,7 @@ This category collects papers that propose graph-based methods, without combinin
 | Enhancing Graph-based Approximate Maximum Inner Product Search via Norm-Adaptive Partitioning | SIGMOD2026 | Zhao et al. | [link](https://dl.acm.org/doi/10.1145/3802051) |
 | FGIM: a Fast Graph-based Indexes Merging Framework for Approximate Nearest Neighbor Search | SIGMOD2026 | Wu et al. | [link](https://dl.acm.org/doi/10.1145/3786651) |
 | VSAG: An Optimized Search Framework for Graph-Based Approximate Nearest Neighbor Search | VLDB2025 | Zhong et al. | [link](https://www.vldb.org/pvldb/vol18/p5017-cheng.pdf) |
+| MERIT: Efficient In-Place Deletion for Dynamic Graph-Based Approximate Nearest Neighbor Indexes | VLDB2027 | Wu et al. | [link](https://arxiv.org/abs/2607.29173) |
 
 ### 2. Combining graph and other categories
 | Title   | Venue   | Authors   | Link   |
@@ -116,6 +93,8 @@ This category collects papers that propose graph-based methods, without combinin
 ### 3. Partitions-based and Distributed
 | Title   | Venue   | Authors   | Link   |
 |-------|--------|----------|-----------|
+| D-LIRA: Budgeted Maintenance for Learned Partition Pruning in Dynamic ANN Search | ICDE2027 | Zeng et al. |  |
+| Balancing Global and Local: Representative Sampling for Large-Scale Vector Data | SIGMOD2026 | Wu et al. | [link](https://dl.acm.org/doi/10.1145/3802019) |
 | ConANN: Conformal Approximate Nearest Neighbor Search | VLDB2026 | Horchidan et al. | [link](https://dl.acm.org/doi/10.14778/3772181.3772184) |
 | Tribase: A Vector Data Query Engine for Reliable and Lossless Pruning Compression using Triangle Inequalities | SIGMOD2025 | Xu et al. | [link](https://dl.acm.org/doi/pdf/10.1145/3709743) |
 | LIRA: A Learning-based Query-aware Partition Framework for Large-scale ANN Search | WWW2025 | Zeng et al. |[link](https://arxiv.org/abs/2503.23409) |
@@ -134,6 +113,7 @@ This category collects papers that propose graph-based methods, without combinin
 ### 4. Quantization-based
 | Title   | Venue   | Authors   | Link   |
 |-------|--------|----------|-----------|
+| SAQ: Pushing the Limits of Vector Quantization through Code Adjustment and Dimension Segmentation | SIGMOD2026 | Li et al. | [link](https://dl.acm.org/doi/10.1145/3769824) |
 | JHQ: Johnson-Lindenstrauss Enhanced Hierarchical Quantization for High-Dimensional Approximate Nearest Neighbor Search | VLDB2026 | Han et al. | [link](https://www.vldb.org/pvldb/vol19/p1530-han.pdf) |
 | Quantization Meets Projection: A Happy Marriage for Approximate k-Nearest Neighbor Search | VLDB2026 | Yang et al. | [link](https://dl.acm.org/doi/10.14778/3797919.3797931) |
 | Boosting Deep Vector Quantization with Progressive Distribution Transformation | SIGKDD2025 | Wang et al. | [link](https://dl.acm.org/doi/pdf/10.1145/3711896.3736863) |
@@ -181,11 +161,17 @@ This category collects papers that propose graph-based methods, without combinin
 | FreshDiskANN: A Fast and Accurate Graph-Based ANN Index for Streaming Similarity Search | 2021                  | Singh et al.                      | [link](https://dcreager.net/pdf/Singh2021.pdf)                                                            |
 | SPANN: Highly-efﬁcient Billion-scale Approximate Nearest Neighbor Search | NeurIPS2021           | Chen et al.                       | [link](https://proceedings.neurips.cc/paper_files/paper/2021/file/299dc35e747eb77177d9cea10a802da2-Paper.pdf) |
 | I/O Optimizations for Graph-Based Disk-Resident Approximate Nearest Neighbor Search: A Design Space Exploration | VLDB2026 | Li et al. | [link](https://dl.acm.org/doi/10.14778/3801059.3801064) |
+| DiskJoin: Large-scale Vector Similarity Join with SSD | SIGMOD2026 | Chen et al. | [link](https://dl.acm.org/doi/10.1145/3769780) |
+| GPS: Revisiting the Data Layout for Disk-based High-Dimensional Vector Search | SIGMOD2026 | Yin et al. | [link](https://dl.acm.org/doi/10.1145/3802069) |
+| Aker: Density-Aware Approximate Caching for Vector Search | VLDB2026 | Oh et al. | [link](https://doi.org/10.14778/3828612.3828627) |
 
 
 ### 8. Survey and benchmark
 | Title   | Venue   | Authors   | Link   |
 |-------|--------|----------|-----------|
+| An In-Depth Study of Filter-Agnostic Vector Search on a PostgreSQL Database System: [Experiments & Analysis] | SIGMOD2026 | Lu et al. | [link](https://dl.acm.org/doi/10.1145/3802011) |
+| VecBench: A Controllable Benchmark for Filtered Vector Search: [Experiments & Analysis] | SIGMOD2026 | Zhang et al. | [link](https://dl.acm.org/doi/10.1145/3802125) |
+| A Survey on Query Processing in Vector Databases | 2026 | Xie et al. | [link](https://xiejiadong.github.io/files/paper/vector_survey.pdf) |
 | Filtered Vector Search: State-of-the-Art and Research Opportunities | VLDB2025 | Chronis et al. | [link](https://dl.acm.org/doi/10.14778/3750601.3750700) |
 | Through the Lens of Hubness: A Revisit on Graph-Based Approximate Nearest Neighbor Search: [Experiments & Analysis] | SIGMOD2026 | Xu et al. | [link](https://dl.acm.org/doi/10.1145/3802120) |
 |An Experimental Evaluation of Hybrid Querying on Vectors | VLDB2025| Zhu et.al| [link](https://www.vldb.org/pvldb/vol19/p183-zheng.pdf) |
@@ -201,6 +187,9 @@ This category collects papers that propose graph-based methods, without combinin
 ### 9. Hybrid and filtered search
 | Title   | Venue   | Authors   | Link   |
 |-------|--------|----------|-----------|
+| Efficient Approximate Nearest Neighbor Search under Multi-Attribute Range Filter (KHI) | ICDE2027 | Yu et al. | [link](https://arxiv.org/abs/2602.15488) |
+| Beyond Vector Search: Querying With and Without Predicates | SIGMOD2026 | Xie et al. | [link](https://dl.acm.org/doi/10.1145/3769765) |
+| FAVOR: Efficient Filter-Agnostic Vector ANNS Based on Selectivity-Aware Exclusion Distances | SIGMOD2026 | Song et al. | [link](https://dl.acm.org/doi/10.1145/3802060) |
 | Generalized Range Filtering Approximate Nearest Neighbor Search: Containment and Overlap | KDD2026 | Liu et al. | [link](https://dl.acm.org/doi/10.1145/3770855.3817986) |
 | SIEVE: Effective Filtered Vector Search with Collection of Indexes | VLDB2025 | Li et al. | [link](https://dl.acm.org/doi/10.14778/3749646.3749725) |
 | Dynamic Range-Filtering Approximate Nearest Neighbor Search | VLDB2025 | Peng et al. | [link](https://www.vldb.org/pvldb/vol18/p3256-deng.pdf) |
@@ -240,6 +229,8 @@ This category collects papers that propose graph-based methods, without combinin
 
 | Title   | Venue   | Authors   | Link   |
 |-------|--------|----------|-----------|
+| HONEYBEE: Efficient Role-based Access Control for Vector Databases via Dynamic Partitioning | SIGMOD2026 | Zhong et al. | [link](https://dl.acm.org/doi/10.1145/3786625) |
+| MVR-cache: Optimizing Semantic Caching via Multi-Vector Retrieval and Learned Prompt Segmentation | ICML2026 | Noshad et al. | [link](https://proceedings.mlr.press/v306/noshad26a.html) |
 | HARMONY: A Scalable Distributed Vector Database for High-Throughput Approximate Nearest Neighbor Search | SIGMOD2026 | Xu et al. | [link](https://dl.acm.org/doi/10.1145/3749167) |
 |OdinANN: Direct Insert for Consistently Stable Performance in Billion-Scale Graph-Based Vector Search | FAST2026| Guo et.al| [link](https://www.usenix.org/system/files/conf%C3%A9rence/fast26/fast26spring-prepub_guo.pdf) |
 | VStream: A Distributed Streaming Vector Search System | VLDB2025 | Gong et al. | [link](https://www.vldb.org/pvldb/vol18/p1593-gao.pdf) |
@@ -258,6 +249,8 @@ This category collects papers that propose graph-based methods, without combinin
 
 | Title   | Venue   | Authors   | Link   |
 |-------|--------|----------|-----------|
+| GustANN: High-Throughput, Cost-Effective Billion-Scale Vector Search with a Single GPU | SIGMOD2026 | Jiang et al. | [link](https://dl.acm.org/doi/10.1145/3769799) |
+| VecFlow: A High-Performance Vector Data Management System for Filtered-Search on GPUs | SIGMOD2026 | Xi et al. | [link](https://dl.acm.org/doi/10.1145/3749189) |
 | GLIDE: GPU-Accelerated ANN Graph Index Construction via Data Locality | ICDE2026 | Ruan et al. | [link](https://icde2026.github.io/accepted-papers.html) |
 | Hitcher: Efficient GPU-based Vector Search via Cluster-Centric Kernel and Hitch-Ride Ordering | KDD2026 | Zhou et al. | [link](https://dl.acm.org/doi/10.1145/3770854.3780212) |
 | Scalable Graph Indexing using GPUs for Approximate Nearest Neighbor Search | SIGMOD2026 | Li et al. | [link](https://arxiv.org/abs/2508.08744) |
