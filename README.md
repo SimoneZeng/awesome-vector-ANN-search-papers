@@ -266,6 +266,7 @@ This category collects papers that propose graph-based methods, without combinin
 |-------|--------|----------|-----------|
 | FARGO: Fast Maximum Inner Product Search via Global Multi-Probing | VLDB2023 | Zhao et al. | [link](https://www.vldb.org/pvldb/vol16/p1100-zheng.pdf) |
 | SINDI: An Efficient Index for Sparse Vector Approximate Maximum Inner Product Search | ICDE2026 | Li et al. | [link](https://arxiv.org/pdf/2509.08395) |
+| Balancing Relevance and Diversity in k-Maximum Inner Product Search | VLDBJ2026 | Huang et al. | [link](https://doi.org/10.1007/s00778-026-00982-8) |
 
 Contact me.
 ximuzeng@std.uestc.edu.cn
